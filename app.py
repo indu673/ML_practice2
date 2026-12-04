@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-model = joblib.load('Loan_model(2).pkl')
+model = joblib.load('Loan_model.pkl')
 
 
 st.title("Loan Approval Prediction System")
