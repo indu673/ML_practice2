@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-import pickle
+import joblib
 
 model = joblib.load('Loan_model(2).pkl')
 
